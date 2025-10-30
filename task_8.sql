@@ -44,7 +44,7 @@ select distinct ship_mode from sales where ship_mode ~* '^s';
 
 
 select distinct ship_mode from sales where ship_mode ~ '^[A-Za-z]+ [A-Za-z]+$';
-SQL
+
 
 select order_id from sales where order_id ~ '-2017-';
 
@@ -74,6 +74,7 @@ select category from sales where category ~ '^Technology$';
 
 
 select product_id from sales where product_id ~ '^FUR-';
+
 
 
 select distinct sub_category from sales where sub_category ~* 'book';
